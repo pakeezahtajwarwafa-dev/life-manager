@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1033201171875",
+    "project_id": "lifemanager-c4aa2",
+    "storage_bucket": "lifemanager-c4aa2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1033201171875:android:353308daab03bfd352ae16",
+        "android_client_info": {
+          "package_name": "com.example.life_manager"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1033201171875-9hotb01ln9h09lgmb6769iueu0n881m2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.life_manager",
+            "certificate_hash": "05b4f33b3b510a889429b14d5f56f6f2e00c8556"
+          }
+        },
+        {
+          "client_id": "1033201171875-rlgju0nepmtuotqcnt0vi0i21q5l9hbj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdiOnBdxZL3vhqnddNeQ7YjXI4JPZkdmY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1033201171875-rlgju0nepmtuotqcnt0vi0i21q5l9hbj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
